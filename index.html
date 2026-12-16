@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Busterchat centraliza WhatsApp, equipo y ventas en un solo panel. CRM comercial simple para conversar, automatizar y cerrar más.">
+  <title>Busterchat | CRM comercial por WhatsApp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="grid-noise"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Busterchat inicio">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-name">Busterchat</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav">
+      <a href="#producto">Producto</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#equipo">Para equipos</a>
+      <a href="privacy-policy/">Privacidad</a>
+      <a class="btn btn-small btn-primary" href="#contacto">Solicitar demo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="producto">
+      <p class="eyebrow">CRM comercial para WhatsApp</p>
+      <h1>Tu operación comercial, <span class="accent">en una sola conversación.</span></h1>
+      <p class="hero-lead">
+        Busterchat reúne WhatsApp, contactos y seguimiento de ventas en un panel web
+        para que tu equipo responda rápido, no pierda oportunidades y cierre con contexto.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contacto">Quiero conocer Busterchat</a>
+        <a class="btn btn-ghost" href="#funciones">Ver funciones</a>
+      </div>
+      <div class="hero-proof">
+        <div class="proof-item">
+          <strong>1 bandeja</strong>
+          <span>para todo tu equipo</span>
+        </div>
+        <div class="proof-item">
+          <strong>Contexto real</strong>
+          <span>contacto, chat y venta</span>
+        </div>
+        <div class="proof-item">
+          <strong>IA útil</strong>
+          <span>automatiza sin perder control</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Vista ilustrativa del panel">
+        <div class="mock-window">
+          <div class="mock-top">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <div class="mock-title">Bandeja comercial</div>
+            <div class="mock-pill">En línea</div>
+          </div>
+          <div class="mock-body">
+            <aside class="mock-sidebar">
+              <div class="mock-side-label">Conversaciones</div>
+              <div class="mock-chat active">
+                <span class="avatar a1">ML</span>
+                <div><b>María López</b><small>¿Me confirmas el pago?</small></div>
+                <em>2m</em>
+              </div>
+              <div class="mock-chat">
+                <span class="avatar a2">CR</span>
+                <div><b>Carlos Ruiz</b><small>Quiero la propuesta</small></div>
+                <em>15m</em>
+              </div>
+              <div class="mock-chat">
+                <span class="avatar a3">TN</span>
+                <div><b>Tienda Norte</b><small>Comprobante enviado</small></div>
+                <em>1h</em>
+              </div>
+            </aside>
+            <section class="mock-thread">
+              <div class="thread-head">
+                <div><b>María López</b><small>WhatsApp · Interesada</small></div>
+                <span class="tag">Venta en seguimiento</span>
+              </div>
+              <div class="bubbles">
+                <p class="bubble in">Hola, ya realicé la transferencia del pedido.</p>
+                <p class="bubble out">¡Gracias, María! Lo reviso y te confirmo en un momento.</p>
+                <p class="bubble in media"><span class="file-ic" aria-hidden="true">&#128196;</span> Comprobante recibido</p>
+                <p class="bubble out">Pago verificado. Tu pedido queda confirmado hoy.</p>
+              </div>
+              <div class="mock-compose">
+                <span>Escribe una respuesta...</span>
+                <span class="send" aria-hidden="true">&#10148;</span>
+              </div>
+            </section>
+            <aside class="mock-panel">
+              <div class="panel-card">
+                <small>Contacto</small>
+                <b>María López</b>
+                <p>+52 55 •••• 1024</p>
+              </div>
+              <div class="panel-card">
+                <small>Estado</small>
+                <b class="good">Pago confirmado</b>
+                <p>Comprobante validado</p>
+              </div>
+              <div class="panel-card ai">
+                <small>Asistente IA</small>
+                <p>Sugiere: enviar resumen de compra y tiempo de entrega.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="funciones">
+      <div class="section-head">
+        <p class="eyebrow">Lo que hace</p>
+        <h2>Todo lo necesario para vender por chat, sin desorden.</h2>
+        <p>Busterchat está pensado para equipos comerciales que usan WhatsApp todos los días y necesitan orden, velocidad y trazabilidad.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h10v7H7l-3 3V7Z" stroke="currentColor" stroke-width="1.7"/><path d="M10 5h10v7l-3-3h-7V5Z" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <h3>Bandeja compartida</h3>
+          <p>Recibe y gestiona conversaciones de WhatsApp desde un solo lugar, con visibilidad para todo el equipo.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-6 7a6 6 0 0 1 12 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Contactos con contexto</h3>
+          <p>Guarda datos clave de cada persona o negocio para que cada respuesta tenga historial y sentido comercial.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M7 7h10M7 12h6M7 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <h3>Seguimiento de ventas</h3>
+          <p>Registra comprobantes y avances comerciales para saber qué está pendiente, pagado o listo para cerrar.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v3m0 12v3M4.2 7.2l2.1 2.1m11.4 5.4 2.1 2.1M3 12h3m12 0h3M6.3 16.8l-2.1 2.1M19.8 5.1l-2.1 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.7"/></svg>
+          </div>
+          <h3>Automatizaciones e IA</h3>
+          <p>Apoya respuestas y tareas repetitivas con automatizaciones y asistencia de IA, manteniendo el control del equipo.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm8 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM4 18a4 4 0 0 1 8 0m0 0a4 4 0 0 1 8 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Trabajo en equipo</h3>
+          <p>Organiza quién atiende cada conversación, evita respuestas duplicadas y da continuidad al cliente.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 14l4-4 4 4 5-6 3 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 20h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Visibilidad operativa</h3>
+          <p>Entiende qué pasa en tu operación comercial: conversaciones activas, pendientes y oportunidades en curso.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="equipo">
+      <div class="split-copy">
+        <p class="eyebrow">Para equipos que venden por conversación</p>
+        <h2>Menos chats perdidos. Más cierres con contexto.</h2>
+        <p>
+          Cuando las ventas dependen de WhatsApp, la información se dispersa fácil: mensajes en varios teléfonos,
+          comprobantes sueltos y seguimientos olvidados. Busterchat ordena ese flujo en un panel web claro.
+        </p>
+        <ul class="check-list">
+          <li><span class="check" aria-hidden="true">&#10003;</span><span>Responde desde una operación centralizada.</span></li>
+          <li><span class="check" aria-hidden="true">&#10003;</span><span>Conoce el historial antes de escribir.</span></li>
+          <li><span class="check" aria-hidden="true">&#10003;</span><span>Da seguimiento a pagos y comprobantes sin perder el hilo.</span></li>
+          <li><span class="check" aria-hidden="true">&#10003;</span><span>Escala la atención con equipo y automatizaciones.</span></li>
+        </ul>
+      </div>
+      <div class="split-panel">
+        <div class="flow-card">
+          <p class="flow-label">Flujo simple</p>
+          <div class="flow-step"><span>1</span><div><b>Llega el mensaje</b><p>El contacto escribe por WhatsApp.</p></div></div>
+          <div class="flow-step"><span>2</span><div><b>Tu equipo responde</b><p>Con historial, etiquetas y contexto comercial.</p></div></div>
+          <div class="flow-step"><span>3</span><div><b>Registras el avance</b><p>Comprobante, venta o siguiente paso en el mismo lugar.</p></div></div>
+          <div class="flow-step"><span>4</span><div><b>Cierras mejor</b><p>Menos fricción para el cliente y para tu operación.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust">
+      <div class="trust-box">
+        <p class="eyebrow">Privacidad y control</p>
+        <h2>Hecho para operar con datos comerciales de forma responsable.</h2>
+        <p>
+          Busterchat maneja información de cuentas, conversaciones y operación comercial. Por eso ponemos la privacidad
+          en un lugar visible: qué datos se usan, para qué y cómo solicitar su eliminación.
+        </p>
+        <a class="text-link" href="privacy-policy/">Leer política de privacidad <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="section cta" id="contacto">
+      <div class="cta-box">
+        <div>
+          <p class="eyebrow">Contacto comercial</p>
+          <h2>¿Quieres ordenar tus ventas por WhatsApp?</h2>
+          <p>Cuéntanos cómo trabaja tu equipo y te mostramos cómo Busterchat puede ayudarte.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:contacto@busterchat.com">contacto@busterchat.com</a>
+          <p class="cta-note">Reemplaza este correo por el canal oficial antes de publicar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <div>
+        <b>Busterchat</b>
+        <p>CRM comercial por WhatsApp y panel web.</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#producto">Producto</a>
+      <a href="#funciones">Funciones</a>
+      <a href="privacy-policy/">Política de privacidad</a>
+      <a href="mailto:contacto@busterchat.com">Contacto</a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> Busterchat. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
